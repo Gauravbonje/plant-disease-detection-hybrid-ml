@@ -1,0 +1,16 @@
+# Ignore dataset
+train/
+val/
+*.jpg
+*.jpeg
+*.png
+*.JPG
+*.PNG
+
+# Ignore temporary files
+__pycache__/
+.DS_Store
+
+# Keep feature and label CSV
+!labels.csv
+!hybrid_features.csv
